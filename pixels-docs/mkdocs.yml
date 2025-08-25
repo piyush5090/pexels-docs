@@ -1,0 +1,16 @@
+site_name: Pixels Docs
+
+nav: 
+  - Setup Guide: index.md
+
+theme: 
+  name: material
+  features:
+    - content.code.copy
+
+markdown_extensions:
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - codehilite:
+      guess_lang: false
